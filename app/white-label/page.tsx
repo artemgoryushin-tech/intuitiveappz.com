@@ -3,7 +3,11 @@ import Link from "next/link";
 import { BeBrokerCTA } from "@/components/BeBrokerCTA";
 import { JsonLd } from "@/components/JsonLd";
 import { SectionHeader } from "@/components/SectionHeader";
-import { siteConfig, whiteLabelPages } from "@/data/site";
+import { cloneScriptPages, siteConfig, whiteLabelPages } from "@/data/site";
+
+const commercialClonePages = cloneScriptPages.filter((page) =>
+  ["binomo-clone-script", "trading-app-clone-script", "binance-clone-script", "metatrader-5-clone-script"].includes(page.slug)
+);
 
 export const metadata: Metadata = {
   title: "White label solutions for brokers",
@@ -50,6 +54,29 @@ export default function WhiteLabelIndexPage() {
               titleAs="h1"
             />
           </div>
+          <section className="mt-8 rounded-[1.5rem] bg-ink p-7 text-white shadow-soft">
+            <p className="text-xs font-black uppercase tracking-[0.02em] text-accent">
+              Connected commercial intent
+            </p>
+            <h2 className="mt-3 text-balance text-3xl font-black tracking-tight">
+              White label research starts where clone-script searches become serious
+            </h2>
+            <p className="mt-4 text-sm leading-7 text-white/70">
+              Teams often start with brand-style clone-script keywords, then need a launch plan for
+              original branding, CRM, KYC, payments, affiliate reporting and compliance controls.
+            </p>
+            <div className="mt-6 grid gap-3 md:grid-cols-2">
+              {commercialClonePages.map((page) => (
+                <Link
+                  key={page.slug}
+                  href={`/clone-script/${page.slug}`}
+                  className="rounded-2xl bg-white/10 p-4 text-sm font-black text-white transition hover:bg-white hover:text-ink"
+                >
+                  {page.title}
+                </Link>
+              ))}
+            </div>
+          </section>
           <div className="mt-10 grid gap-5">
             {whiteLabelPages.map((page) => (
               <Link

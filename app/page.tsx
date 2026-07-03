@@ -12,10 +12,31 @@ import {
   positioning,
   programs,
   rankings,
-  siteConfig
+  siteConfig,
+  whiteLabelPages
 } from "@/data/site";
 
 const featuredPrograms = programs.slice(0, 6);
+const priorityCloneSlugs = [
+  "binomo-clone-script",
+  "trading-app-clone-script",
+  "binance-clone-script",
+  "quotex-clone-script",
+  "pocket-option-clone-script",
+  "metatrader-5-clone-script"
+];
+const priorityWhiteLabelSlugs = [
+  "broker-white-label-solution",
+  "binary-options-platform-software",
+  "forex-broker-crm-software",
+  "trading-platform-launch-cost"
+];
+const priorityClonePages = priorityCloneSlugs
+  .map((slug) => cloneScriptPages.find((page) => page.slug === slug))
+  .filter((page): page is (typeof cloneScriptPages)[number] => Boolean(page));
+const priorityWhiteLabelPages = priorityWhiteLabelSlugs
+  .map((slug) => whiteLabelPages.find((page) => page.slug === slug))
+  .filter((page): page is (typeof whiteLabelPages)[number] => Boolean(page));
 
 export const metadata: Metadata = {
   alternates: {
@@ -87,6 +108,50 @@ export default function HomePage() {
             </div>
           </div>
           <HeroVisual />
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-5 py-16">
+        <SectionHeader
+          eyebrow="Priority research paths"
+          title="Start with the pages Google should understand first"
+          description="These high-intent pages connect the commercial searches, white label planning and compliance notes into one crawl path from the homepage."
+        />
+        <div className="mt-9 grid gap-6 lg:grid-cols-2">
+          <div className="surface-card rounded-[1.5rem] p-7">
+            <p className="text-xs font-black uppercase tracking-[0.02em] text-brand">
+              Clone-script demand
+            </p>
+            <div className="mt-5 grid gap-3">
+              {priorityClonePages.map((page) => (
+                <Link
+                  key={page.slug}
+                  href={`/clone-script/${page.slug}`}
+                  className="rounded-2xl bg-cream/80 p-4 transition hover:bg-brand hover:text-white"
+                >
+                  <p className="text-sm font-black">{page.title}</p>
+                  <p className="mt-2 text-sm leading-6 opacity-75">{page.keyword}</p>
+                </Link>
+              ))}
+            </div>
+          </div>
+          <div className="surface-card rounded-[1.5rem] p-7">
+            <p className="text-xs font-black uppercase tracking-[0.02em] text-accent">
+              White label decisions
+            </p>
+            <div className="mt-5 grid gap-3">
+              {priorityWhiteLabelPages.map((page) => (
+                <Link
+                  key={page.slug}
+                  href={`/white-label/${page.slug}`}
+                  className="rounded-2xl bg-white p-4 shadow-sm transition hover:bg-ink hover:text-white"
+                >
+                  <p className="text-sm font-black">{page.title}</p>
+                  <p className="mt-2 text-sm leading-6 opacity-75">{page.keyword}</p>
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 

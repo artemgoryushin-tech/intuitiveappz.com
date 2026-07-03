@@ -3,7 +3,32 @@ import Link from "next/link";
 import { BeBrokerCTA } from "@/components/BeBrokerCTA";
 import { JsonLd } from "@/components/JsonLd";
 import { WhiteLabelFlowVisual } from "@/components/Visuals";
-import { cloneScriptPages, siteConfig } from "@/data/site";
+import { cloneScriptPages, siteConfig, whiteLabelPages } from "@/data/site";
+
+const intentClusters = [
+  {
+    title: "Digital options platform searches",
+    description:
+      "Commercial searches around Binomo, Quotex, Pocket Option and similar apps usually need trading room, demo/real accounts, payments, CRM and strict risk language.",
+    slugs: ["binomo-clone-script", "quotex-clone-script", "pocket-option-clone-script", "iq-option-clone-script"]
+  },
+  {
+    title: "Crypto exchange and trading app scope",
+    description:
+      "Crypto and trading app queries need wallet, ledger, security, liquidity, referrals, support workflows and a clear original-brand launch plan.",
+    slugs: ["binance-clone-script", "okx-clone-script", "bybit-clone-script", "crypto-exchange-clone-script"]
+  },
+  {
+    title: "Broker and charting infrastructure",
+    description:
+      "Broker-style searches should connect CRM, KYC, IB or affiliate tracking, reporting, support, risk controls and platform governance.",
+    slugs: ["exness-clone-script", "metatrader-5-clone-script", "tradingview-clone-script", "trading-app-clone-script"]
+  }
+];
+
+const whiteLabelDecisionPages = whiteLabelPages.filter((page) =>
+  ["broker-white-label-solution", "binary-options-platform-software", "forex-broker-crm-software"].includes(page.slug)
+);
 
 export const metadata: Metadata = {
   title: "Clone script guides for trading, broker and crypto platforms",
@@ -79,6 +104,57 @@ export default function CloneScriptIndexPage() {
         </div>
 
         <div className="mt-12 grid gap-5 md:grid-cols-2">
+          <div className="md:col-span-2 grid gap-5 lg:grid-cols-3">
+            {intentClusters.map((cluster) => (
+              <section key={cluster.title} className="surface-card rounded-[1.5rem] p-6">
+                <h2 className="text-balance text-2xl font-black tracking-tight text-ink">
+                  {cluster.title}
+                </h2>
+                <p className="mt-3 text-sm leading-7 text-muted">{cluster.description}</p>
+                <div className="mt-5 grid gap-2">
+                  {cluster.slugs.map((slug) => {
+                    const page = cloneScriptPages.find((item) => item.slug === slug);
+                    if (!page) return null;
+
+                    return (
+                      <Link
+                        key={page.slug}
+                        href={`/clone-script/${page.slug}`}
+                        className="rounded-xl bg-cream/80 px-4 py-3 text-sm font-black text-ink transition hover:bg-brand hover:text-white"
+                      >
+                        {page.keyword}
+                      </Link>
+                    );
+                  })}
+                </div>
+              </section>
+            ))}
+          </div>
+
+          <section className="md:col-span-2 rounded-[1.5rem] bg-ink p-7 text-white shadow-soft">
+            <p className="text-xs font-black uppercase tracking-[0.02em] text-accent">
+              White label next step
+            </p>
+            <h2 className="mt-3 text-balance text-3xl font-black tracking-tight">
+              After the clone-script search, compare the operating model
+            </h2>
+            <p className="mt-4 max-w-3xl text-sm leading-7 text-white/70">
+              These pages explain the infrastructure behind launch cost, CRM, payments, affiliate
+              reporting and compliance so the clone-script topic connects to a practical B2B decision.
+            </p>
+            <div className="mt-6 grid gap-3 md:grid-cols-3">
+              {whiteLabelDecisionPages.map((page) => (
+                <Link
+                  key={page.slug}
+                  href={`/white-label/${page.slug}`}
+                  className="rounded-2xl bg-white/10 p-4 text-sm font-black text-white transition hover:bg-white hover:text-ink"
+                >
+                  {page.title}
+                </Link>
+              ))}
+            </div>
+          </section>
+
           {cloneScriptPages.map((page) => (
             <Link
               key={page.slug}
