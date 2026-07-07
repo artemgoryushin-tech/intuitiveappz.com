@@ -28,6 +28,7 @@ Keep entries short, dated, and useful for future automation runs.
 
 ## Completed Runs
 
+- 2026-07-07: `english-affiliate-content-growth` chose `Practical Guide` mode on branch `codex/auto-en-content-2026-07-07`, deepening `/guias/broker-affiliate-brand-bidding` with a conservative brand-keyword workflow, Google Ads financial/trademark policy framing, Pepperstone-style traffic-source validation, metrics and internal links.
 - 2026-06-30: `english-affiliate-content-growth` chose `Existing Content Refresh` mode on branch `codex/auto-en-content-2026-06-30`, refreshing the forex CPA cluster around FXTM, Axi and FxPro. Source basis: official FXTM commission materials, Axi affiliate page and FxPro partner FAQ; Axi stale USD 1,200/biweekly wording was corrected to current public USD 600/monthly wording.
 - 2026-06-23: `english-affiliate-content-growth` chose `Practical Guide` mode on branch `codex/auto-en-content-2026-06-23`, deepening `/guias/how-to-negotiate-with-affiliate-manager` with traffic-proof, payable-event, compliance-rule and capped-test negotiation guidance. Source basis: FxPro affiliate FAQ, Kraken affiliate/support pages and Google Ads financial-products policy.
 - 2026-06-16: `english-affiliate-content-growth` refreshed the English `crypto-fintech-affiliate-programs` collection on branch `codex/auto-en-content-2026-06-16`, tightening Coinbase, Kraken and TradingView claims against official sources.
@@ -65,6 +66,7 @@ None recorded yet.
 
 ## Source Concerns
 
+- 2026-07-07: For broker affiliate brand bidding, never imply the source is allowed from ad-platform policy alone. Require official program terms, local financial-ad rules and written manager approval for exact keywords, ad copy, landing page and target GEO.
 - 2026-06-23: For broker affiliate negotiation content, keep paid-traffic and brand-bidding wording conditional. Source rules differ by program and Google Ads treats financial services, CFDs, forex and crypto as restricted policy areas.
 - 2026-06-16: Coinbase public help content does not publish a universal commission rate; keep payout language qualification-based unless the partner agreement is in hand.
 - 2026-06-16: Kraken public affiliate messaging is product- and region-dependent; avoid universal availability claims and note futures-promotion approval limits.

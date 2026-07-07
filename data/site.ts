@@ -1275,7 +1275,7 @@ export const guides: Guide[] = [
   {
     slug: "broker-affiliate-brand-bidding",
     title: "Brand bidding in broker affiliate programs",
-    description: "Why buying brand keywords can block an affiliate account and how to validate rules first.",
+    description: "How broker affiliates should validate brand keywords, trademark rules, paid-search policy and manager approval before buying traffic.",
     keyword: "brand bidding broker affiliates",
     sections: [
       "Many programs prohibit or limit brand keywords, lookalike domains and typo domains.",
@@ -2730,13 +2730,47 @@ export const guideDeepDives: Record<string, GuideDeepDive> = {
       "Run separate links for SEO, creators, paid search and communities",
       "Review net payout after the validation window before scaling"
     ]
+  },
+  "broker-affiliate-brand-bidding": {
+    intro:
+      "Brand bidding can look attractive because users already know the broker or exchange, but it is also one of the fastest ways to lose an affiliate account if the program treats brand keywords, display URLs, typo domains or ad copy as restricted. Review it as a compliance workflow before treating it as a traffic source.",
+    checklist: [
+      "Written approval for exact brand, competitor, typo and product keywords",
+      "Confirmation that the target country, entity and product can be promoted with paid search",
+      "Landing page proof that the affiliate site is independent and not the official broker channel",
+      "Risk warning, affiliate disclosure and balanced product context visible before the CTA",
+      "Separate campaign, keyword, ad group, UTM and subID tracking for brand terms",
+      "A small test cap, approved ad-copy examples and a review date with the manager"
+    ],
+    mistakes: [
+      "Assuming Google keyword rules override stricter affiliate-program rules",
+      "Using the broker name in ad text without checking trademark and program restrictions",
+      "Sending brand-keyword clicks directly to the broker without proving incremental value",
+      "Using lookalike domains, typo domains or copy that resembles the official channel",
+      "Mixing brand search with generic forex, crypto or trading campaigns under one link"
+    ],
+    metrics: [
+      "Incremental FTDs versus existing organic or direct demand",
+      "Approved FTD rate by keyword group",
+      "Net CPA after rejected or held conversions",
+      "Quality score and landing-page compliance status",
+      "Trademark, policy or manager-flagged disapprovals",
+      "Support complaints or user confusion signals"
+    ],
+    actionPlan: [
+      "Classify keywords as own-brand, competitor-brand, typo-domain, product and generic terms",
+      "Check affiliate terms, ad-platform policy and local financial-ad rules before launch",
+      "Send sample ads, landing page and tracking plan to the manager for written approval",
+      "Run a capped test with separate subIDs and no direct-to-offer shortcut",
+      "Scale only after the program confirms traffic quality and no policy issues appear"
+    ]
   }
 };
 
 export const editorialProfile = {
   author: "AffiliatePro Hub editorial team",
   reviewer: "Commercial and editorial compliance review",
-  lastUpdated: "2026-07-03",
+  lastUpdated: "2026-07-07",
   policyUrl: "/metodologia",
   disclosureUrl: "/divulgacao",
   riskNotice:
@@ -3137,6 +3171,57 @@ export const guideSeoEnhancements: Record<string, GuideSeoEnhancement> = {
         question: "Can I scale paid traffic after a manager approves the affiliate account?",
         answer:
           "Not automatically. Get written approval for the traffic source, brand terms, claims, landing page, target GEO and financial-ad policy requirements before scaling."
+      }
+    ]
+  },
+  "broker-affiliate-brand-bidding": {
+    expandedSections: [
+      {
+        title: "Start with program rules",
+        body:
+          "Do not treat brand bidding as allowed just because a keyword can be purchased in an ad platform. Broker and exchange affiliate agreements can be stricter than platform policy, and Pepperstone's public eligibility language is a useful example: traffic sources must meet compliance standards, risk warnings must be visible, content must not mislead users and the source must not disguise itself as the official Pepperstone channel. Ask the manager for exact rules on brand terms, competitor names, typo domains, display URLs, direct linking and negative keywords before a test goes live."
+      },
+      {
+        title: "Separate trademark policy from affiliate approval",
+        body:
+          "Google Ads says trademark complaints are reviewed based on use in the ad itself, not only the landing page, and it may restrict ads from direct competitors or ads that use a mark in a confusing, deceptive or misleading way. That is not a commercial approval from the affiliate program. The safer workflow is to keep ad copy clearly editorial, make the independent affiliate relationship visible on the landing page and avoid wording that could make the ad look like the broker's official channel."
+      },
+      {
+        title: "Check financial-ad restrictions by product",
+        body:
+          "Brand-keyword campaigns are still financial-services campaigns when they promote forex, CFDs, crypto, digital options or trading software. Google requires financial-product advertisers to follow local regulations and visible disclosure rules, restricts complex speculative products to eligible locations with approval, and does not allow binary-options ads or binary-options informational destinations. That means the same keyword plan can be acceptable for a software subscription page but unsuitable for a short-cycle trading offer."
+      },
+      {
+        title: "Prove incremental value",
+        body:
+          "A manager will usually care whether brand bidding creates new qualified users or merely intercepts demand the brand would have received anyway. Use separate campaigns, subIDs and landing pages for brand terms, then compare approved FTD rate, net CPA, reversal rate, support complaints and policy flags against generic search, SEO and creator traffic. If the campaign cannot prove incremental qualified traders, negotiate another source instead of forcing scale."
+      }
+    ],
+    internalLinks: [
+      { label: "Financial compliance", href: "/guias/financial-affiliate-compliance" },
+      { label: "Traffic sources", href: "/guias/best-traffic-sources-for-broker-affiliates" },
+      { label: "Negotiate with managers", href: "/guias/how-to-negotiate-with-affiliate-manager" },
+      { label: "Broker affiliate metrics", href: "/guias/broker-affiliate-metrics" },
+      { label: "Pepperstone review", href: "/reviews/pepperstone-affiliate-program" },
+      { label: "TradingView review", href: "/reviews/tradingview-affiliate-program" },
+      { label: "Kraken review", href: "/reviews/kraken-affiliate-program" },
+      { label: "Forex CPA programs", href: "/programas/forex-cpa-affiliate-programs" }
+    ],
+    faq: [
+      {
+        question: "Can broker affiliates bid on brand keywords?",
+        answer:
+          "Only when the affiliate program, ad platform and local financial-ad rules allow it. Get written approval for exact keywords, ad copy, landing page, country and tracking before buying traffic."
+      },
+      {
+        question: "Is Google Ads trademark policy enough to approve brand bidding?",
+        answer:
+          "No. Google policy is only one layer. Affiliate program terms, manager approval, local financial-services rules and product restrictions can still block a campaign."
+      },
+      {
+        question: "What should affiliates track in a brand-bidding test?",
+        answer:
+          "Track brand and competitor terms separately from generic search, then measure approved FTDs, qualified traders, net CPA, reversals, policy flags and user-confusion signals."
       }
     ]
   }
